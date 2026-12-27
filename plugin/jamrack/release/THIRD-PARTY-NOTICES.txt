@@ -1,0 +1,32 @@
+JamRack uses the following components. Licence texts are in the "licences" folder.
+
+FluidSynth 2.5.7 - LGPL 2.1 (LGPL-2.1-FluidSynth.txt)
+  Copyright (c) Peter Hanappe and others. https://www.fluidsynth.org
+  Shipped as a separate shared library that you can replace. The exact sources,
+  with our build changes, are attached to the same release:
+  fluidsynth-2.5.7-jamrack-source.tar.gz
+
+GeneralUser GS 2.0.3 (SoundFont) by S. Christian Collins (GeneralUser-GS.txt)
+MuseScore General (SoundFont, optional download) - MIT (MuseScore_General.md)
+
+JUCE 8 - used under the JUCE 8 licence. Copyright (c) Raw Material Software Limited
+  and, compiled in through JUCE:
+  FLAC (FLAC.txt), Ogg Vorbis (OggVorbis.txt), HarfBuzz (HarfBuzz.txt),
+  SheenBidi - Apache 2.0 (SheenBidi-Apache-2.0.txt), libpng (libpng.txt),
+  zlib (zlib.txt), VST3 SDK - MIT (VST3-SDK.txt).
+  This software is based in part on the work of the Independent JPEG Group
+  (IJG-libjpeg.txt).
+
+fdlibm: Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+  Developed at SunSoft, a Sun Microsystems, Inc. business. Permission to use, copy,
+  modify, and distribute this software is freely granted, provided that this notice
+  is preserved.
+V8 (Math.hypot algorithm): Copyright 2016 the V8 project authors. BSD 3-Clause (V8.txt).
+
+GuitarSet (data used to tune the guitar recognition) - CC BY 4.0
+  Q. Xi, R. Bittner, J. Pauwels, X. Ye, J. P. Bello, "GuitarSet: A Dataset for Guitar
+  Transcription", ISMIR 2018. https://guitarset.weebly.com
+  Settings were derived from the recordings; no recording is included.
+
+Fonts - SIL Open Font License 1.1: Unbounded, Barlow Condensed, Spline Sans Mono
+  (OFL-*.txt).

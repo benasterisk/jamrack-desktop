@@ -10,7 +10,7 @@ INSTALL
   Close your music software, copy the two .vst3 folders whole, then rescan the plugins.
   Windows  C:\Program Files\Common Files\VST3
   macOS    ~/Library/Audio/Plug-Ins/VST3   (Finder: Go > Go to Folder...)
-           Intel only. The plugins are not notarised by Apple. If macOS blocks them, open
+           Intel and Apple Silicon. The plugins are not notarised by Apple. If macOS blocks them, open
            Terminal and paste:
              xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/JamRack*.vst3
   Linux    ~/.vst3   (glibc 2.35 or later: Ubuntu 22.04, Debian 12...)

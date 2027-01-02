@@ -44,6 +44,7 @@ that are not in this repository.
 | `JAMRACK_FLUIDSYNTH_SHARED` | `OFF` | FluidSynth as a separate library, needed for anything you distribute (LGPL) |
 | `JAMRACK_ASIO` | `OFF` | ASIO in the Windows application: distributing it needs an agreement with Steinberg |
 | `JAMRACK_DSP_ONLY` | `OFF` | only the guitar engines and their tests, without JUCE |
+| `CMAKE_OSX_ARCHITECTURES` | this Mac | `"arm64;x86_64"` builds universal macOS files, as published |
 
 ## Where things are
 

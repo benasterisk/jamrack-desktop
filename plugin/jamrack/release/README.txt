@@ -8,7 +8,7 @@ WINDOWS 10/11 (64-bit)
   Unzip the whole folder, then open JamRack.exe. Keep the files together.
   If Windows shows "Windows protected your PC": More info, then Run anyway
   (the program has no paid signature).
-MACOS (Intel processor)
+MACOS (10.15 or later; 11 or later on Apple Silicon)
   Unzip, move JamRack.app to Applications. First launch: right-click it, Open, then
   Open again; or System Settings > Privacy & Security > Open Anyway. Allow the microphone:
   that is how the guitar comes in.

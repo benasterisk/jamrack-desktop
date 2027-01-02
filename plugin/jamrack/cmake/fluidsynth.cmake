@@ -95,6 +95,11 @@ function(jamrack_add_fluidsynth)
   endif()
   endif()
 
+  if(JAMRACK_FLUIDSYNTH_SHARED AND NOT MSVC)
+    # __FILE__ in its asserts: no folder of the build machine in a published library
+    target_compile_options(libfluidsynth-OBJ PRIVATE "-ffile-prefix-map=${fluidsynth_SOURCE_DIR}=fluidsynth")
+  endif()
+
   add_library(jamrack_fluidsynth INTERFACE)
   target_link_libraries(jamrack_fluidsynth INTERFACE libfluidsynth)
   target_include_directories(jamrack_fluidsynth INTERFACE
